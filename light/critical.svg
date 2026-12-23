@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="24" viewBox="0 0 72 24"><title>Critical</title><rect x=".5" y=".5" width="71" height="23" rx="6" fill="none" stroke="#cf222e" stroke-opacity="0.65"/><text text-anchor="middle" x="45.5" y="16.2" fill="#1f2328" font-family="-apple-system,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">Critical</text><g transform="translate(7 5) scale(0.5833333333333334)" stroke="#cf222e" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 16h.01" />
+  <path d="M12 8v4" />
+  <path d="M15.312 2a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586l-4.688-4.688A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2z" />
+</g></svg>
